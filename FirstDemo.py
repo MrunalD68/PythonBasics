@@ -10,4 +10,11 @@ print(str)
 
 b,c,d = 4,5.5,"Manaswi"
 
-print(b,c,d)
+print("{}{} ".format("Value is ",b))
+print("{}{}".format("Value is ",c))
+
+print("{}{}".format("Value is ",d))
+
+print(type(b))
+print(type(c))
+print(type(d))
